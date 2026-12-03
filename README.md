@@ -167,3 +167,8 @@ SolidCraft versions ignore the pictures.
   counts anything overhanging more than 45°. `test/render.py` renders a run and measures the cut thread against the
   analytic Edison form. `test/matrix.py` runs every base × interior × foot option, checks the
   diameters against the standards, and runs the error cases.
+
+
+## License
+
+[MIT](LICENSE)
