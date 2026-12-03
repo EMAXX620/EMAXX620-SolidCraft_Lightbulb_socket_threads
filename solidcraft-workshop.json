@@ -13,6 +13,7 @@
   "permissions": [],
   "files": [
     { "asset": "lightbulb-socket-threads.zip", "role": "package" },
+	{ "path": "docs/printedexample.png", "role": "image" },
     { "path": "docs/cover.png", "role": "image" },
     { "path": "docs/choice-pictures.png", "role": "image" }
   ]
