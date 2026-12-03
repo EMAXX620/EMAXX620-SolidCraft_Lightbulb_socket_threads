@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "lightbulb-socket-threads",
+  "name": "Lightbulb Socket Threads",
+  "kind": "plugin",
+  "version": "1.6.0",
+  "licence": "MIT",
+  "min_app_version": "0.45.0",
+  "summary": "Screw bases for household lightbulbs (E10 to E40) with the real Edison thread, hollow or solid, ready to 3D print.",
+  "description": "README.md",
+  "category": "generators",
+  "tags": ["lightbulb", "edison-thread", "e26", "e27", "lamp", "socket", "threads", "3d-printing"],
+  "permissions": [],
+  "files": [
+    { "asset": "lightbulb-socket-threads.zip", "role": "package" },
+    { "path": "docs/cover.png", "role": "image" },
+    { "path": "docs/choice-pictures.png", "role": "image" }
+  ]
+}
